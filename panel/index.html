@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>音轨锯</title>
+<style>
+  html, body {
+    margin: 0; height: 100%;
+    background: #232323; color: #d6d6d6;
+    font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+  }
+  body {
+    display: flex; flex-direction: column;
+    padding: 10px; box-sizing: border-box; gap: 8px;
+  }
+  #start {
+    background: #3a3a3a; color: #e8e8e8;
+    border: 1px solid #555; border-radius: 3px;
+    padding: 7px 0; font-size: 13px; cursor: pointer;
+  }
+  #start:hover { background: #4a4a4a; }
+  #start:disabled { color: #777; cursor: default; }
+  #statusWrap { overflow: hidden; white-space: nowrap; }
+  #status { display: inline-block; white-space: nowrap; }
+  #status.marquee { animation: ss-marquee 8s linear infinite; }
+  @keyframes ss-marquee {
+    0%, 15%   { transform: translateX(0); }
+    85%, 100% { transform: translateX(var(--ss-shift)); }
+  }
+</style>
+</head>
+<body>
+  <button id="start">开始处理</button>
+  <div id="statusWrap"><span id="status">就绪</span></div>
+  <script src="js/cep.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

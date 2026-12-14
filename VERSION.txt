@@ -1,0 +1,12 @@
+﻿StemSaw v4.20.2 完整版
+========================
+构建时间: 2026-12-07
+
+内置 Python 3.11.9 + tkinter 8.6 + torch 2.5.1(CPU) + onnxruntime-directml 1.24.4
+内置模型: SCNet 12.3 MB / BS-RoFormer 721 MB / TIGER-DnR 16.3 MB
+内置 ffmpeg 9.1
+
+新设备三步：解压 → 双击 setup.bat → 打开达芬奇（工作区 → 脚本 → 音轨锯）
+PR 面板：setup.bat 装完后重启 Premiere Pro → 窗口 → 扩展 → 音轨锯（PR 24–26.x）
+首次使用：达芬奇 首选项 → 系统 → 常规 → 外部脚本 → 选「本地」，然后重启达芬奇。
+菜单由 Lua 启动器提供，不需要系统装 Python，全程不需要联网。

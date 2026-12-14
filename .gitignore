@@ -1,0 +1,10 @@
+runtime/
+models/
+tools/
+demucs_env/
+demucs_cuda_env/
+__pycache__/
+*.py[cod]
+*.log
+SHA256.txt
+

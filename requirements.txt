@@ -1,0 +1,7 @@
+numpy
+soundfile
+torch
+torchaudio
+onnxruntime-directml
+demucs
+diffq

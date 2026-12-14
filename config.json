@@ -1,0 +1,9 @@
+{
+  "quality": "fast",
+  "target_track": 0,
+  "watermark": "tieniu",
+  "vocals_instrumental": true,
+  "temp_dir": "",
+  "output_dir": "",
+  "_help": "quality: fast/quality/vocals/cinematic（弹窗里选）\ntarget_track: 0=自动选最上方 | 数字=只处理指定轨道(如3=A3)\nwatermark: 输出文件名前缀与 WAV 元数据里的字样，留空则不加\nvocals_instrumental: 人声模式是否同时输出伴奏（true/false）\ntemp_dir: 临时作业目录（留空=系统临时目录）\noutput_dir: 固定输出目录（留空=素材旁边建『乐器拆解』）"
+}
