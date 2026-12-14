@@ -15,9 +15,7 @@ python -m pip install -r requirements.txt
 
 模型文件会下载到 `models/`，并校验文件大小与 SHA256。首次使用时需要联网。
 
-**DaVinci Resolve Studio 18/19/20 专用插件** · by viola
-
-一键将音频中的每种乐器分离为独立轨道——无需专业音频工程知识。
+**DaVinci Resolve Studio 与 Adobe Premiere Pro 音频插件** · by viola
 
 ---
 
